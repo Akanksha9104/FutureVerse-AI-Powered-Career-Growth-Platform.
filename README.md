@@ -42,11 +42,11 @@ Explore different possible career identities through AI-generated future scenari
 
 **Software Engineer Persona**
 
-![Software Engineer Persona](YOUR_SOFTWARE_ENGINEER_SCREENSHOT_LINK)
+![Software Engineer Persona](screenshots/Screenshot%202026-10-30%20130828.png)
 
 **Product Manager Persona**
 
-![Product Manager Persona](YOUR_PRODUCT_MANAGER_SCREENSHOT_LINK)
+![Product Manager Persona](screenshots/Screenshot%202026-10-30%20131750.png)
 
 ### 🗺️ 3. AI Career Roadmap
 
@@ -54,19 +54,20 @@ Generate personalized career roadmaps based on individual goals, existing skills
 
 **Career Roadmap Input Form**
 
-![Career Roadmap Input](YOUR_ROADMAP_INPUT_SCREENSHOT_LINK)
+![Career Roadmap Input](screenshots/Screenshot%202026-11-02%20212713.png)
 
 **Generated Career Roadmap**
 
-![Generated Career Roadmap](YOUR_GENERATED_ROADMAP_SCREENSHOT_LINK)
+![Generated Career Roadmap](screenshots/Screenshot%202026-11-02%20212749.png)
 
 **Personalized Learning Journey**
 
-![Learning Journey](YOUR_LEARNING_PHASES_SCREENSHOT_LINK)
+![Learning Phases](screenshots/Screenshot%202026-11-02%20212757.png)
+
 
 **Recommended Projects & Career Tips**
 
-![Recommended Projects](YOUR_RECOMMENDED_PROJECTS_SCREENSHOT_LINK)
+![Recommended Projects and Career Tips](screenshots/Screenshot%202026-11-02%20212829.png)
 
 ## 🎯 Purpose of the Project
 
