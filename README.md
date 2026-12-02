@@ -33,8 +33,8 @@ FutureVerse is an AI-powered career growth and productivity platform designed to
 
 The main workspace displaying the user's career growth journey, career readiness overview, learning streak, skills explored, and experience points.
 
-![FutureVerse Dashboard] (Screenshot 2026-10-29 150044.png…)
-)
+![FutureVerse Dashboard](screenshots/Screenshot%202026-10-28%20151843.png))
+
 
 ### 🚀 2. Future Personas
 
